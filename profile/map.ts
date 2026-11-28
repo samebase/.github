@@ -36,9 +36,9 @@ function svg(theme: (typeof themes)[keyof typeof themes]) {
   <rect width="1200" height="604" fill="${fill}"/>
 
   ${box(690, 28, 482, 96)}
-  ${repo(710, 60, "identity-hub")}
+  ${repo(710, 60, "public-identity-broker")}
   ${title(710, 88, "Sign in with Google and GitHub")}
-  ${note(710, 111, "one sign-in client for each deployment")}
+  ${note(710, 111, "login.samebase.com, no registration")}
   ${arrow(931, 124, 931, 184)}
 
   ${box(28, 214, 250, 150)}
