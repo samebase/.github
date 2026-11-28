@@ -7,9 +7,9 @@
   <rect width="1200" height="604" fill="#ffffff"/>
 
   <rect x="690" y="28" width="482" height="96" fill="#ffffff" stroke="#394447" stroke-width="2"/>
-  <text x="710" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#394447">identity-hub</text>
+  <text x="710" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#394447">public-identity-broker</text>
   <text x="710" y="88" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#394447">Sign in with Google and GitHub</text>
-  <text x="710" y="111" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#6b7679">one sign-in client for each deployment</text>
+  <text x="710" y="111" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#6b7679">login.samebase.com, no registration</text>
   <line x1="931" y1="124" x2="931" y2="184" stroke="#394447" stroke-width="2" marker-end="url(#head)"/>
 
   <rect x="28" y="214" width="250" height="150" fill="#ffffff" stroke="#394447" stroke-width="2"/>
